@@ -1,0 +1,8 @@
+{
+  "name": "Dashboard Monitoring Perangkat KDKMP",
+  "description": "Pemantauan real-time pengajuan klaim kerusakan, penggantian unit, perbaikan teknis, dan verifikasi serial number perangkat gerai KDKMP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
